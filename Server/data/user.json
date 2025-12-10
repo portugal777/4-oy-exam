@@ -1,0 +1,34 @@
+[
+    {
+        "id": "5cffbb94-5efb-4bf8-b81d-20de1eb20c32",
+        "username": "testuser",
+        "email": "test@example.com",
+        "role": "user",
+        "password": "$2b$12$C7RCuGh/CKbdEuXkIlCcHOUfwhjZkd2rA42xvXpMkylikh/.AvH5e",
+        "createdAt": "2025-12-10T15:22:37.365Z"
+    },
+    {
+        "id": "8f7fadd8-9502-4aac-816a-544490402f24",
+        "username": "user1",
+        "email": "user1@test.com",
+        "role": "user",
+        "password": "$2b$12$8swfa7v4bbC3KSqXjlHyAOq/SoVF.gEtS.nJfzhmCfdQ0G2bjmwey",
+        "createdAt": "2025-12-10T15:55:24.573Z"
+    },
+    {
+        "id": "29b37909-4c11-46a5-8a01-625d6cf917af",
+        "username": "user2",
+        "email": "user2@test.com",
+        "role": "user",
+        "password": "$2b$12$/5qXTTGy7yVZPqzFdE.Btemq3vkK16Yig8mLoQ8vi2ofqGhL3UsMG",
+        "createdAt": "2025-12-10T16:00:43.231Z"
+    },
+    {
+        "id": "9db939e7-0d66-4a29-8bc1-446b4eb1a213",
+        "username": "Bobur",
+        "email": "bobur@gmail.com",
+        "role": "user",
+        "password": "$2b$12$0yDaSXlSogDnWoB2uSkt/ebtiqpjlQq26hVgE6DsB9x7zkbVg1P1q",
+        "createdAt": "2025-12-10T16:13:00.300Z"
+    }
+]
